@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Build outputs
+build/
+out/
+CMakeCache.txt
+CMakeFiles/
+
+# Nsight Systems captures & exports
+*.nsys-rep
+*.qdrep
+*.qdstrm
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
